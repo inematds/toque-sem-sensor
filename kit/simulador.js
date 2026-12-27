@@ -97,7 +97,7 @@
     c.textAlign = 'right'; c.fillStyle = '#a5a5b1'; c.fillText(T.gCam, r, H - 6);
     c.lineWidth = 1; c.strokeStyle = '#4a4a58'; linha({ x: l, y: Y(b) }, { x: r, y: Y(b) }); c.textAlign = 'left'; c.fillText(T.gBase + ': ' + b, l, Y(b - Tato.MAOS[e.mao].tremor) + fs + 4);
     c.setLineDash([8, 6]); c.lineWidth = 2; c.strokeStyle = '#FACC15'; linha({ x: l, y: Y(b + e.limite) }, { x: r, y: Y(b + e.limite) }); c.setLineDash([]);
-    c.textAlign = 'right'; c.fillStyle = '#FACC15'; c.fillText(T.gLim + ': ' + (b + e.limite), r, Y(b + e.limite) - 6);
+    c.textAlign = 'right'; c.fillStyle = '#FACC15'; c.fillText(T.gLim + ': ' + b + ' + ' + e.limite + ' = ' + (b + e.limite), r, Y(b + e.limite) - 6);
     if (!e.r || !e.n) return;
     c.strokeStyle = '#38bdf8'; c.lineWidth = 2; c.beginPath(); for (var i = 0; i < e.n; i++) { var p = e.r.pontos[i]; if (i) c.lineTo(X(p.x), Y(p.mA)); else c.moveTo(X(p.x), Y(p.mA)); } c.stroke();
     var u = e.r.pontos[e.n - 1]; bola({ x: X(u.x), y: Y(u.mA) }, 5, '#fff');
