@@ -35,7 +35,7 @@ Cada objeto es un resorte: está a cierta distancia del dedo, empuja tantos gram
 | Vaso de plástico | 45 mm | 20 g por mm | 150 g |
 | Tuerca de acero | 70 mm | 200 g por mm | no se daña |
 
-**Pedido para la IA:** "Crea `kit/tato.js`, que funcione en el navegador y en Node, con esta tabla en `OBJETOS`. Escribe `forca(objeto, x)`: cero antes de tocar y, después, distancia por gramos por milímetro, hasta 1,000 g."
+**Pedido para la IA:** "Crea `kit/tato.js`, que funcione en el navegador y en Node, con esta tabla en `OBJETOS`. Escribe `forca(objeto, x)`: cero antes de tocar y, después, distancia por gramos por milímetro, hasta 1000 g."
 
 **Verifica:** la pluma en 59 mm da cero; en 70 mm da 5 g.
 
@@ -55,20 +55,20 @@ Cada objeto es un resorte: está a cierta distancia del dedo, empuja tantos gram
 **Pedido para la IA:** "Escribe `sentiu(mao, mA, limite)`, que responde sí cuando la corriente supera lo normal por más que el límite. No puede recibir el objeto. Escribe `fechar(opções)`: baja 0.2 mm cada vez y termina en sentiu, noAr, estragou o naoSentiu. Escribe `ensaiar(mao, semente)`: 500 mediciones en el aire, el mayor temblor más 20%. Escribe `placar(mao, objeto, limite, n)`."
 
 **Verifica:** `node --test tests/tato.test.js`. Las pruebas que no pueden faltar:
-1. mano ligera, pluma, límite 10: 1,000 de 1,000 a tiempo;
+1. mano ligera, pluma, límite 10: 1.000 de 1.000 a tiempo;
 2. el límite 3 detiene en el aire y el límite 30 dobla la pluma, siempre;
-3. mano dura, pluma: ningún límite de 1 a 60 llega a 200 de 1,000.
+3. mano dura, pluma: ningún límite de 1 a 60 llega a 200 de 1.000.
 
 ## Fase 4: el dibujo
 
 **Pedido para la IA:** "Dibuja en un canvas 2D, sin bibliotecas. Arriba, un antebrazo con el motor, un cable amarillo hasta la punta y un dedo de dos piezas que baja sobre el objeto. En la mano dura, pon engranajes entre el motor y el cable. Abajo, la gráfica de la corriente con la línea del límite punteada."
 
-**Verifica:** abre `kit/index.html?limite=10&demo=1`. El dedo se detiene en la pluma y la página dice "¡Lo sintió y se detuvo!".
+**Verifica:** abre `kit/index.html?lang=es&limite=10&demo=1`. El dedo se detiene en la pluma y la página dice "¡Lo sintió y se detuvo!".
 
 ## Fase 5: los controles y los idiomas
 
 - Botones para el objeto y la mano, un control deslizante para el límite y el botón de cerrar.
-- "Dejar que el programa elija" usa `ensaiar`; "Repetir 1,000 veces" usa `placar`.
+- "Dejar que el programa elija" usa `ensaiar`; "Repetir 1.000 veces" usa `placar`.
 - Todo el texto está en `kit/textos.js`, con las mismas claves en los tres idiomas.
 
 **Verifica:** abre con 320 px de ancho, sin desplazamiento hacia los lados, en los tres idiomas.

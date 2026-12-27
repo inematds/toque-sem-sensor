@@ -31,7 +31,7 @@ Este kit serve para você entender, mexendo na tela, como um robô sente uma pen
 
 **O simulador**
 
-- **[Dedo que fecha na tela](kit/index.html)**: mostra o motor, o cabo, o objeto e a linha da corrente.
+- **[Dedo que fecha na tela](https://inematds.github.io/toque-sem-sensor/kit/)**: mostra o motor, o cabo, o objeto e a linha da corrente.
 - **Três objetos**: pena, copo de plástico e porca de aço.
 - **Duas mãos**: uma em que o empurrão volta até o motor e uma dura.
 - **Limite automático**: o programa mede o tremor no ar e escolhe quando parar.

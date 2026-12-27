@@ -31,7 +31,7 @@ Este kit sirve para que entiendas, probando en la pantalla, cómo un robot sient
 
 **El simulador**
 
-- **[Dedo que se cierra en la pantalla](kit/index.html)**: muestra el motor, el cable, el objeto y la línea de la corriente.
+- **[Dedo que se cierra en la pantalla](https://inematds.github.io/toque-sem-sensor/kit/?lang=es)**: muestra el motor, el cable, el objeto y la línea de la corriente.
 - **Tres objetos**: pluma, vaso de plástico y tuerca de acero.
 - **Dos manos**: una en la que el empuje regresa hasta el motor y una dura.
 - **Límite automático**: el programa mide el temblor en el aire y elige cuándo parar.

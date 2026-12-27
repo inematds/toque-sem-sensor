@@ -63,7 +63,7 @@ Each object is a spring. It sits some distance from the finger, pushes a number 
 
 **Request for the AI:** "Draw on a 2D canvas, with no library. At the top, a forearm with the motor, a yellow cable to the tip and a two-part finger that comes down on the object. In the stiff hand, put gears between the motor and the cable. At the bottom, the current chart with the limit as a dashed line."
 
-**Check:** open `kit/index.html?limite=10&demo=1`. The finger stops at the feather and the page says "Felt it and stopped!".
+**Check:** open `kit/index.html?lang=en&limite=10&demo=1`. The finger stops at the feather and the page says "It felt it and stopped!".
 
 ## Phase 5: the controls and the languages
 

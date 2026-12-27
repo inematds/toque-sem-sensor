@@ -31,7 +31,7 @@ This kit helps you understand, by playing on screen, how a robot feels a feather
 
 **The simulator**
 
-- **[Finger that closes on screen](kit/index.html)**: shows the motor, the cable, the object and the current line.
+- **[Finger that closes on screen](https://inematds.github.io/toque-sem-sensor/kit/?lang=en)**: shows the motor, the cable, the object and the current line.
 - **Three objects**: feather, plastic cup and steel nut.
 - **Two hands**: one where the push travels back to the motor and a stiff one.
 - **Automatic limit**: the program measures the jitter in the air and chooses when to stop.
