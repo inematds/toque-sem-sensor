@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Toque sem Sensor (Toque sin Sensor) es un simulador gratis que muestra cómo un robot siente que tocó una pluma sin tener un sensor en la punta del dedo. Tú eliges el objeto y el tipo de mano, cierras el dedo y miras la corriente eléctrica del motor. Cuando la corriente sube, es señal de contacto. Sirve para quien vio el video de la mano robótica y sintió curiosidad, para docentes y para quien disfruta armar cosas. Solo necesitas un navegador. Es un modelo simplificado, con medidas de ejemplo: no es el programa de un robot real.
+Toque sem Sensor (Tacto sin Sensor) es un simulador gratis que muestra cómo un robot siente que tocó una pluma sin tener un sensor en la punta del dedo. Tú eliges el objeto y el tipo de mano, cierras el dedo y miras la corriente eléctrica del motor. Cuando la corriente sube, es señal de contacto. Sirve para quien vio el video de la mano robótica y sintió curiosidad, para docentes y para quien disfruta armar cosas. Solo necesitas un navegador. Es un modelo simplificado, con medidas de ejemplo: no es el programa de un robot real.
 
 📖 **Guía de uso:** https://inematds.github.io/toque-sem-sensor/guia/es/ · 🕹️ **Simulador:** https://inematds.github.io/toque-sem-sensor/kit/?lang=es · 🛠️ **Construir desde cero:** [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
